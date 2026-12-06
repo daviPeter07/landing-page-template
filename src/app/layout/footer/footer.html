@@ -1,0 +1,62 @@
+<footer class="secao-escura bg-background text-foreground">
+  <div class="container-site grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr]">
+    <div class="flex flex-col gap-5">
+      <a routerLink="/" [attr.aria-label]="empresa.nome + ', página inicial'" class="w-fit">
+        <app-logo completo class="h-32" />
+      </a>
+      <p class="max-w-xs text-sm text-muted-foreground">
+        {{ empresa.slogan }}. {{ empresa.cidade }}.
+      </p>
+    </div>
+
+    <div>
+      <h2 class="mb-4 text-xs font-medium tracking-[0.22em] text-muted-foreground uppercase">
+        Páginas
+      </h2>
+      <ul class="grid gap-2 text-sm">
+        @for (item of navegacao; track item.href) {
+          <li>
+            <a [routerLink]="item.href" class="underline-offset-4 hover:underline">{{
+              item.label
+            }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="mb-4 text-xs font-medium tracking-[0.22em] text-muted-foreground uppercase">
+        Atendimento
+      </h2>
+      <ul class="grid gap-3 text-sm">
+        <li>
+          <a
+            [href]="whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 underline-offset-4 hover:underline"
+          >
+            <app-icon name="whatsapp" />
+            WhatsApp {{ contato.telefone }}
+          </a>
+        </li>
+        <li>
+          <a
+            [href]="contato.instagram.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 underline-offset-4 hover:underline"
+          >
+            <app-icon name="instagram" />
+            Instagram {{ contato.instagram.usuario }}
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-border">
+    <div class="container-site py-6 text-xs text-muted-foreground">
+      <p>{{ empresa.nome }} · {{ empresa.cidade }} · Todos os direitos reservados</p>
+    </div>
+  </div>
+</footer>

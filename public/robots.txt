@@ -1,0 +1,7 @@
+# Libera todas as páginas para os buscadores.
+# A linha Sitemap é preenchida no build com o `site` de src/app/core/empresa.ts.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml

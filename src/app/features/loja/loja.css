@@ -1,0 +1,31 @@
+/* Classes da loja (opcional). Importado em src/styles.css; sai junto com a pasta da loja. */
+
+@layer components {
+  .link-loja {
+    @apply cursor-pointer rounded-sm text-sm font-medium text-foreground/80 underline underline-offset-4 outline-none hover:text-marca focus-visible:ring-2 focus-visible:ring-ring/50;
+  }
+  .opcao-filtro {
+    @apply flex cursor-pointer items-center gap-3 rounded-md px-1 py-1.5 text-sm text-foreground hover:bg-suave/60;
+  }
+  .opcao-filtro.desativada {
+    @apply cursor-not-allowed text-muted-foreground hover:bg-transparent;
+  }
+  .faixa-preco {
+    @apply grid grid-cols-[1rem_minmax(0,1fr)] items-start gap-x-3 rounded-md px-1 py-1.5 text-sm;
+  }
+  .moeda-campo {
+    @apply pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-sm text-muted-foreground;
+  }
+  .campo-preco {
+    @apply h-10 w-full rounded-md border border-input bg-white pr-2 pl-9 text-sm tabular-nums outline-none placeholder:text-muted-foreground focus:border-marca focus:ring-2 focus:ring-ring/50;
+  }
+  .grade-loja {
+    @apply grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 md:grid-cols-3 lg:gap-y-10 2xl:grid-cols-4;
+  }
+  .link-trilha {
+    @apply rounded-sm outline-none hover:text-marca hover:underline hover:underline-offset-4 focus-visible:ring-2 focus-visible:ring-ring/50;
+  }
+  .passo-sacola {
+    @apply flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-input text-foreground transition-colors outline-none hover:border-marca focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}

@@ -1,0 +1,89 @@
+<app-page-hero eyebrow="Sobre o ateliê" titulo="Pequenas fornadas, peças com história">
+  <p>
+    O {{ empresa.nome }} faz cerâmica, velas e papelaria à mão, em {{ empresa.cidade }}. Cada peça
+    passa pelas mãos de alguém do começo ao fim.
+  </p>
+</app-page-hero>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid items-center gap-12 lg:grid-cols-2">
+    <div class="flex flex-col gap-6 text-lg">
+      <app-eyebrow>Como trabalhamos</app-eyebrow>
+      <h2 class="text-3xl leading-tight font-medium tracking-tight text-marca sm:text-4xl">
+        Devagar, do barro à embalagem
+      </h2>
+      <p class="text-muted-foreground">
+        Torneamos, esmaltamos e queimamos as peças no próprio ateliê. Por isso cada caneca tem
+        pequenas diferenças de cor e de forma, e algumas peças saem em quantidade limitada.
+      </p>
+      <p class="text-muted-foreground">
+        No Instagram
+        <a
+          [href]="contato.instagram.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-marca underline-offset-4 hover:underline"
+          >{{ contato.instagram.usuario }}</a
+        >
+        você acompanha as fornadas novas.
+      </p>
+      <a routerLink="/loja" class="btn btn-primario mt-2 h-12 w-fit px-6 text-base">
+        Ver a loja
+        <app-icon name="arrow-right" />
+      </a>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <img
+        ngSrc="/images/exemplo/vaso-areia.svg"
+        alt="Vaso de cerâmica em tom areia com um galho verde"
+        width="800"
+        height="800"
+        class="aspect-[3/4] w-full rounded-t-full rounded-b-3xl bg-white object-cover"
+      />
+      <img
+        ngSrc="/images/exemplo/prato-verde.svg"
+        alt="Prato raso de cerâmica verde"
+        width="800"
+        height="800"
+        class="mt-12 aspect-[3/4] w-full rounded-3xl rounded-tr-[6rem] bg-white object-cover"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="bg-suave py-20 md:py-28">
+  <div class="container-site">
+    <app-eyebrow>O que você encontra</app-eyebrow>
+    <h2
+      class="mt-4 max-w-3xl text-3xl leading-tight font-medium tracking-tight text-marca sm:text-5xl"
+    >
+      Para usar todo dia e para dar de presente
+    </h2>
+    <ul class="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+      @for (linha of linhas; track linha.titulo) {
+        <li [appReveal]="($index % 3) * 60" class="border-t border-marca/25 pt-5">
+          <h3 class="flex items-center gap-2.5 text-xl font-medium text-marca">
+            <span aria-hidden="true" class="simbolo text-xs text-detalhe"></span>
+            {{ linha.titulo }}
+          </h3>
+          <p class="mt-2 text-muted-foreground">{{ linha.texto }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="py-20 md:py-28">
+  <div class="container-site">
+    <ul class="grid gap-10 sm:grid-cols-3">
+      @for (n of numeros; track n.rotulo) {
+        <li [appReveal]="$index * 80" class="border-l-2 border-destaque pl-6">
+          <p class="font-display text-5xl text-marca">{{ n.valor }}</p>
+          <p class="mt-2 text-muted-foreground">{{ n.rotulo }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<app-cta-atendimento />

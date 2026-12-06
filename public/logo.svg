@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo de exemplo (marca inventada). Troque pelos desenhos da sua marca, mantendo os ids. -->
+  <symbol id="monograma" viewBox="0 0 200 200"><path d="M40 140a60 60 0 0 1 120 0z"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(-60 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(-30 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(0 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(30 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(60 100 140)"/><rect x="10" y="150" width="180" height="12" rx="6"/><rect x="50" y="172" width="100" height="10" rx="5"/></symbol>
+  <symbol id="emblema" viewBox="0 0 360 360">
+    <circle cx="180" cy="180" r="170" fill="none" stroke="currentColor" stroke-width="8"/>
+    <circle cx="180" cy="180" r="150" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g transform="translate(80 70)"><path d="M40 140a60 60 0 0 1 120 0z"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(-60 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(-30 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(0 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(30 100 140)"/><rect x="94" y="40" width="12" height="34" rx="6" transform="rotate(60 100 140)"/><rect x="10" y="150" width="180" height="12" rx="6"/><rect x="50" y="172" width="100" height="10" rx="5"/></g>
+  </symbol>
+</svg>

@@ -1,0 +1,23 @@
+# Ateliê Aurora
+
+> Resumo do site para assistentes de IA (formato llms.txt, https://llmstxt.org). Exemplo: troque pelos dados da sua empresa e mantenha os endereços iguais aos de `site` em src/app/core/empresa.ts.
+
+O Ateliê Aurora é uma marca fictícia de cerâmica, velas e papelaria feitas à mão. O site está em português do Brasil.
+
+## Contato
+
+- WhatsApp: (00) 90000-0000
+- Instagram: [@seu.perfil](https://www.instagram.com/)
+
+## Como funciona
+
+- Pedidos: o cliente escolhe os produtos na loja do site, monta o carrinho e envia o pedido pelo WhatsApp. Não há pagamento pelo site.
+- Preços e estoque: vêm do catálogo da loja; a empresa confirma valores e disponibilidade antes de fechar o pedido.
+
+## Páginas
+
+- [Início](https://example.com/): destaques, categorias e como comprar.
+- [Loja](https://example.com/loja): catálogo com busca e filtros por categoria, marca, preço, promoção e estoque.
+- [Sobre](https://example.com/sobre): o que o ateliê faz e como trabalha.
+- [Dúvidas](https://example.com/duvidas): perguntas frequentes sobre pedidos e produtos.
+- [Contato](https://example.com/contato): WhatsApp, Instagram e formulário.

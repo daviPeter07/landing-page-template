@@ -1,0 +1,306 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nome": "Canecas e xícaras"
+    },
+    {
+      "id": 2,
+      "nome": "Velas"
+    },
+    {
+      "id": 3,
+      "nome": "Papelaria"
+    },
+    {
+      "id": 4,
+      "nome": "Mesa posta"
+    },
+    {
+      "id": 5,
+      "nome": "Kits de presente"
+    }
+  ],
+  "marcas": [
+    {
+      "id": 1,
+      "nome": "Aurora"
+    },
+    {
+      "id": 2,
+      "nome": "Barro Bom"
+    },
+    {
+      "id": 3,
+      "nome": "Pavio Lento"
+    },
+    {
+      "id": 4,
+      "nome": "Papel Pardo"
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Caneca Terracota 350 ml",
+      "sku": "CAN-01",
+      "preco": 79.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/caneca-terracota.svg",
+      "categoriaId": 1,
+      "marcaId": 2,
+      "estoque": 12,
+      "kit": false,
+      "descricao": "Caneca de cerâmica torneada à mão, com esmalte terracota e faixa em tom areia. Vai ao micro-ondas e à lava-louças.",
+      "fotos": [
+        "/images/exemplo/caneca-terracota.svg",
+        "/images/exemplo/caneca-areia.svg"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Caneca Mata 350 ml",
+      "sku": "CAN-02",
+      "preco": 79.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/caneca-verde.svg",
+      "categoriaId": 1,
+      "marcaId": 2,
+      "estoque": 8,
+      "kit": false,
+      "descricao": "Caneca de cerâmica em verde-escuro com faixa mostarda. Cada peça tem pequenas variações de cor.",
+      "fotos": [
+        "/images/exemplo/caneca-verde.svg"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Caneca Areia 300 ml",
+      "sku": "CAN-03",
+      "preco": 69.9,
+      "precoOriginal": 84.9,
+      "foto": "/images/exemplo/caneca-areia.svg",
+      "categoriaId": 1,
+      "marcaId": 1,
+      "estoque": 3,
+      "kit": false,
+      "descricao": "Caneca em esmalte areia, leve e com alça larga. Edição limitada.",
+      "fotos": [
+        "/images/exemplo/caneca-areia.svg"
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Xícara de Café com Pires",
+      "sku": "XIC-01",
+      "preco": 59.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/xicara-azul.svg",
+      "categoriaId": 1,
+      "marcaId": 2,
+      "estoque": 0,
+      "kit": false,
+      "descricao": "Xícara de 120 ml com pires, em azul profundo.",
+      "fotos": [
+        "/images/exemplo/xicara-azul.svg"
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Vela Alecrim e Limão",
+      "sku": "VEL-01",
+      "preco": 64.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/vela-alecrim.svg",
+      "categoriaId": 2,
+      "marcaId": 3,
+      "estoque": 15,
+      "kit": false,
+      "descricao": "Vela de cera vegetal em pote de vidro reaproveitável. Cerca de 35 horas de queima.",
+      "fotos": [
+        "/images/exemplo/vela-alecrim.svg",
+        "/images/exemplo/vela-baunilha.svg"
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Vela Baunilha e Fava",
+      "sku": "VEL-02",
+      "preco": 64.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/vela-baunilha.svg",
+      "categoriaId": 2,
+      "marcaId": 3,
+      "estoque": 9,
+      "kit": false,
+      "descricao": "Vela de cera vegetal com notas de baunilha. Cerca de 35 horas de queima.",
+      "fotos": [
+        "/images/exemplo/vela-baunilha.svg"
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Vela Lavanda",
+      "sku": "VEL-03",
+      "preco": 54.9,
+      "precoOriginal": 64.9,
+      "foto": "/images/exemplo/vela-lavanda.svg",
+      "categoriaId": 2,
+      "marcaId": 3,
+      "estoque": 2,
+      "kit": false,
+      "descricao": "Vela de cera vegetal com óleo essencial de lavanda.",
+      "fotos": [
+        "/images/exemplo/vela-lavanda.svg"
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Caderno Costurado Verde A5",
+      "sku": "CAD-01",
+      "preco": 49.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/caderno-verde.svg",
+      "categoriaId": 3,
+      "marcaId": 4,
+      "estoque": 20,
+      "kit": false,
+      "descricao": "Caderno A5 com 96 folhas pólen 90 g, costura aparente e capa em papel kraft tingido.",
+      "fotos": [
+        "/images/exemplo/caderno-verde.svg"
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Caderno Costurado Terracota A5",
+      "sku": "CAD-02",
+      "preco": 49.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/caderno-terracota.svg",
+      "categoriaId": 3,
+      "marcaId": 4,
+      "estoque": 14,
+      "kit": false,
+      "descricao": "Caderno A5 com 96 folhas pólen 90 g e costura aparente.",
+      "fotos": [
+        "/images/exemplo/caderno-terracota.svg"
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Caderno de Bolso Mostarda",
+      "sku": "CAD-03",
+      "preco": 29.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/caderno-mostarda.svg",
+      "categoriaId": 3,
+      "marcaId": 4,
+      "estoque": null,
+      "kit": false,
+      "descricao": "Caderno A6 com 48 folhas lisas. Feito sob encomenda.",
+      "fotos": [
+        "/images/exemplo/caderno-mostarda.svg"
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Prato Raso Folha",
+      "sku": "PRA-01",
+      "preco": 89.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/prato-verde.svg",
+      "categoriaId": 4,
+      "marcaId": 2,
+      "estoque": 6,
+      "kit": false,
+      "descricao": "Prato raso de 26 cm em cerâmica de alta temperatura.",
+      "fotos": [
+        "/images/exemplo/prato-verde.svg"
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "Prato Fundo Terracota",
+      "sku": "PRA-02",
+      "preco": 94.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/prato-terracota.svg",
+      "categoriaId": 4,
+      "marcaId": 2,
+      "estoque": 4,
+      "kit": false,
+      "descricao": "Prato fundo de 22 cm, ideal para massas e sopas.",
+      "fotos": [
+        "/images/exemplo/prato-terracota.svg"
+      ]
+    },
+    {
+      "id": 13,
+      "nome": "Vaso Areia Pequeno",
+      "sku": "VAS-01",
+      "preco": 119.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/vaso-areia.svg",
+      "categoriaId": 4,
+      "marcaId": 1,
+      "estoque": 1,
+      "kit": false,
+      "descricao": "Vaso de 18 cm para flores secas ou um galho verde.",
+      "fotos": [
+        "/images/exemplo/vaso-areia.svg"
+      ]
+    },
+    {
+      "id": 14,
+      "nome": "Kit Café da Manhã",
+      "sku": "KIT-01",
+      "preco": 149.9,
+      "precoOriginal": 169.7,
+      "foto": "/images/exemplo/kit-cafe.svg",
+      "categoriaId": 5,
+      "marcaId": 1,
+      "estoque": 5,
+      "kit": true,
+      "descricao": "Duas canecas terracota e um caderno de bolso, em caixa de presente com laço.",
+      "fotos": [
+        "/images/exemplo/kit-cafe.svg",
+        "/images/exemplo/caneca-terracota.svg",
+        "/images/exemplo/caderno-mostarda.svg"
+      ]
+    },
+    {
+      "id": 15,
+      "nome": "Kit Relaxar",
+      "sku": "KIT-02",
+      "preco": 119.9,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/kit-relax.svg",
+      "categoriaId": 5,
+      "marcaId": 1,
+      "estoque": 7,
+      "kit": true,
+      "descricao": "Vela de alecrim, vela de lavanda e um cartão escrito à mão.",
+      "fotos": [
+        "/images/exemplo/kit-relax.svg",
+        "/images/exemplo/vela-alecrim.svg",
+        "/images/exemplo/vela-lavanda.svg"
+      ]
+    },
+    {
+      "id": 16,
+      "nome": "Kit Escrita",
+      "sku": "KIT-03",
+      "preco": 0,
+      "precoOriginal": null,
+      "foto": "/images/exemplo/kit-escrita.svg",
+      "categoriaId": 5,
+      "marcaId": 1,
+      "estoque": null,
+      "kit": true,
+      "descricao": "Monte o seu kit com cadernos e papéis à escolha. Preço sob consulta.",
+      "fotos": [
+        "/images/exemplo/kit-escrita.svg"
+      ]
+    }
+  ]
+}
